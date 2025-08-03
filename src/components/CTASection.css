@@ -1,0 +1,69 @@
+.cta-section {
+  padding: 3.5rem 1.5rem;
+  background: linear-gradient(to right, #fbe4ff, #fceaff, #f3d9ff);
+  text-align: center;
+  color: #d63384; /* pink primary text color */
+  border-top: 1px solid #f9d8f2;
+}
+
+.cta-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.cta-heading {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.4px;
+  background: linear-gradient(to right, #ff70a6, #ff94d9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .cta-heading {
+    font-size: 2.8rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cta-heading {
+    font-size: 3.2rem;
+  }
+}
+
+.cta-subtext {
+  font-size: 1.1rem;
+  color: #e64980; /* softened pink tone */
+  opacity: 0.9;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-button-wrapper {
+  padding-top: 1rem;
+}
+
+.cta-button {
+  background: linear-gradient(to right, #ffb3ec, #ff80c9);
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(255, 112, 202, 0.3);
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+  background: linear-gradient(to right, #ff99dd, #ff66b2);
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(255, 105, 180, 0.4);
+}
